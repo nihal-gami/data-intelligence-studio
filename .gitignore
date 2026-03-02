@@ -1,0 +1,29 @@
+# Environment & secrets — never commit
+.env
+
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+dist/
+bin/
+
+# Test output & reports
+reports/
+*.json
+*.xml
+
+# Go test cache
+/tmp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS artifacts
+.DS_Store
+Thumbs.db
